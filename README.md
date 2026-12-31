@@ -2,7 +2,7 @@
 
 [![Quiz API](https://github.com/22f3001505/nevermind-api/actions/workflows/quiz.yml/badge.svg)](https://github.com/22f3001505/nevermind-api/actions/workflows/quiz.yml)
 
-This Django REST API turns a skills quiz into ranked IT roles and a learning roadmap. The [React client](https://github.com/22f3001505/nevermind) displays the results. [Try the quiz](https://nevermind-career.vercel.app/) or follow a request through the backend below.
+This Django REST API turns a skills quiz into ranked IT roles and a learning roadmap. The [React client](https://github.com/22f3001505/nevermind) displays the results. [See a real quiz result](https://github.com/22f3001505/nevermind#quiz-result) or follow a request through the backend below. The hosted API is offline. Use the local setup for interactive testing.
 
 ## Follow a quiz submission
 
