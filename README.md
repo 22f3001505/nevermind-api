@@ -1,5 +1,7 @@
 # Never Mind API
 
+[![Quiz API](https://github.com/22f3001505/nevermind-api/actions/workflows/quiz.yml/badge.svg)](https://github.com/22f3001505/nevermind-api/actions/workflows/quiz.yml)
+
 This Django REST API turns a skills quiz into ranked IT roles and a learning roadmap. The [React client](https://github.com/22f3001505/nevermind) displays the results. [Try the quiz](https://nevermind-career.vercel.app/) or follow a request through the backend below.
 
 ## Follow a quiz submission
@@ -33,5 +35,7 @@ curl -fsS http://127.0.0.1:8000/api/quiz/questions/
 ## Check the validation boundary
 
 Nine distinct answers and one duplicate would give a request ten entries. The API still rejects it with HTTP 400. The [regression tests](prediction/tests.py) cover this case, short quizzes, valid lengths and out-of-range values. They exercise input validation independently of the trained model.
+
+The endpoint tests also verify that scoring weights stay out of the question response, invalid submissions create no records and the returned roadmap matches the saved career. The successful submission test uses fixed model responses so it exercises scoring, ranking rules and storage without depending on a particular model version.
 
 See the [route list](prediction/urls.py) for career details, quiz history, authentication and topic progress.
